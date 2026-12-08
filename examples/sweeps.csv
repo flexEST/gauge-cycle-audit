@@ -1,0 +1,12 @@
+cycle,direction,setpoint,reading
+sweep2,down,500,500
+sweep1,up,0,1
+sweep1,down,0,2
+sweep2,up,0,2
+sweep2,down,0,2
+sweep1,up,500,503
+sweep1,down,500,497
+sweep2,up,500,509
+sweep1,up,1000,1000
+sweep1,down,1000,1001
+sweep2,up,1000,999
